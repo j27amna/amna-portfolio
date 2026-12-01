@@ -8,10 +8,10 @@ export const site = {
   email: "amnajehanzeb.tech@gmail.com",
   github: "https://github.com/j27amna",
   linkedin: "https://linkedin.com/in/j27amna",
-  /** [ADD] résumé PDF path or URL, e.g. "/amna-jehanzeb-resume.pdf" 
+  /** [ADD] résumé PDF path or URL, e.g. "/amna-jehanzeb-resume.pdf" */
   resumeUrl: null as string | null,
   /** [ADD] flags are shown by default; set SHOW_ADD_FLAGS=false to hide them */
-  showAddFlags: process.env.SHOW_ADD_FLAGS == "false",
+  showAddFlags: process.env.SHOW_ADD_FLAGS !== "false",
   jobTitle: "Artificial Intelligence Student",
   alumniOf: "UIT University",
   description:
