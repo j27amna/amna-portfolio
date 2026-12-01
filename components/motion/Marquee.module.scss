@@ -1,0 +1,38 @@
+@use "abstracts/mixins" as *;
+
+.marquee {
+  overflow: hidden;
+  padding-block: 0.9rem;
+  border-block: 1px solid var(--hairline);
+  background: var(--surface-panel);
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: slide 70s linear infinite;
+}
+
+.marquee:hover .track { animation-play-state: paused; }
+
+.set {
+  display: flex;
+  flex: none;
+  gap: 2.5rem;
+  padding-inline-end: 2.5rem;
+  list-style: none;
+
+  li {
+    @include mono-label;
+    color: var(--c-text-300);
+    white-space: nowrap;
+  }
+}
+
+@keyframes slide {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track { animation: none; }
+}

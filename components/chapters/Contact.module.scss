@@ -1,0 +1,13 @@
+@use "abstracts/mixins" as *;
+
+.cta {
+  display: inline-block;
+  padding: 1rem 1.6rem;
+  border: 1px solid var(--c-cyan-400);
+  background: var(--c-midnight-900);
+  color: var(--c-text-100) !important;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: var(--fs-h4);
+  text-decoration: none !important;
+  &:hover { border-color: var(--c-purple-300); }
+}

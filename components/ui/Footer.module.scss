@@ -1,0 +1,10 @@
+@use "abstracts/mixins" as *;
+
+.footer {
+  max-width: var(--max-w);
+  margin-inline: auto;
+  padding: 3rem calc(var(--gutter) + var(--rail-w)) 3rem var(--gutter);
+  color: var(--c-text-300);
+  font-size: var(--fs-small);
+  border-top: 1px solid var(--hairline);
+}

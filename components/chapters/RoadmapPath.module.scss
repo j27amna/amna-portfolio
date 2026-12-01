@@ -1,0 +1,9 @@
+.svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+
+  path { fill: none; stroke: var(--c-purple-300); stroke-width: 1.5; }
+  circle { fill: var(--c-cyan-400); }
+  text { fill: var(--c-text-300); font-family: var(--font-mono), ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+}

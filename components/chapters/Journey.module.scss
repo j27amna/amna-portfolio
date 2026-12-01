@@ -1,0 +1,19 @@
+@use "abstracts/mixins" as *;
+
+.split {
+  display: grid;
+  gap: 2rem;
+  min-width: 0;
+
+  @include bp(lg) {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 5fr);
+    align-items: start;
+  }
+}
+
+.timeline {
+  @include bp(lg) {
+    position: sticky;
+    top: calc(var(--header-h) + 2rem);
+  }
+}

@@ -1,0 +1,19 @@
+@use "abstracts/mixins" as *;
+
+.section {
+  padding-block: var(--section-pad);
+
+  h2 { font-size: var(--fs-h2); }
+}
+
+.label {
+  @include mono-label;
+  margin-bottom: 1rem;
+  color: var(--c-cyan-400);
+}
+
+.intro {
+  max-width: 52ch;
+  margin-top: 1rem;
+  color: var(--c-text-300);
+}

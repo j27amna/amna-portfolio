@@ -1,0 +1,28 @@
+@use "abstracts/mixins" as *;
+
+.rows {
+  list-style: none;
+  border-top: 1px solid var(--hairline);
+
+  li { border-bottom: 1px solid var(--hairline); }
+  li + li { margin-top: 0; }
+
+  summary {
+    display: flex;
+    gap: 1rem;
+    align-items: baseline;
+    padding: 1rem 0;
+    font-family: var(--font-display), system-ui, sans-serif;
+    font-size: var(--fs-h4);
+    cursor: pointer;
+    &:hover { color: var(--c-cyan-400); }
+  }
+
+  p { padding: 0 0 1.25rem 2.75rem; color: var(--c-text-300); }
+}
+
+.num {
+  @include mono-label;
+  min-width: 1.75rem;
+  color: var(--c-cyan-400);
+}

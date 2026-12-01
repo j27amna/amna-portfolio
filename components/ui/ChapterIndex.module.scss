@@ -1,0 +1,25 @@
+@use "abstracts/mixins" as *;
+
+.rail {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  z-index: 40;
+  width: var(--rail-w);
+  transform: translateY(-50%);
+
+  ol { list-style: none; display: grid; justify-items: center; }
+
+  a {
+    @include mono-label;
+    display: grid;
+    place-items: center;
+    min-width: 28px;
+    min-height: 28px;
+    color: var(--c-text-300);
+    letter-spacing: 0;
+    text-decoration: none;
+    &:hover,
+    &[aria-current] { color: var(--c-cyan-400); }
+  }
+}
